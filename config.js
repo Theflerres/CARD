@@ -401,8 +401,8 @@ const SITE_CONFIG = {
       { titulo: "Album Ordem Paranormal Genesis", status: "finalizado", sigilo: true },
       { titulo: "Album BTWO - Tempestade Vermelha", status: "em espera" },
       { titulo: "Retrofossil", status: "finalizado", recente: true },
-      { titulo: "lillie_elysium", status: "em producao" },
-      { titulo: "Vick", status: "em espera" },
+      { titulo: "lillie_elysium", status: "finalizado", recente: true, link: "https://youtu.be/d93i2UWBd70", icon: "youtube-app-white-icon.webp" },
+      { titulo: "Vick", status: "em producao" },
     ],
     videoProjects: [
       { titulo: "FCNSMP", status: "finalizado" },
